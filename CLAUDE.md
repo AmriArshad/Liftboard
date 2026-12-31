@@ -148,11 +148,11 @@ Later ideas (don't build these unless asked): muscle-group split, comparing two 
 - Small, focused commits using Conventional Commits (`feat:`, `fix:`, `chore:`, `test:`, `docs:`, `ci:`).
 - Do work on feature branches (`feat/upload`, `feat/exercise-explorer`) and merge through PRs. Tag releases (`v0.1.0`).
 - **Don't add `Co-Authored-By` lines or session-link trailers to commit messages.**
-- Don't commit or push unless Amri asks.
+- Commit and push regularly, and open a PR when you are confident the job is done. Loop through the tasks until all are done. Start subagents or a swarm when needed. Amri merges.
 
 ## Working with Amri
 
 - Amri is an IT Ops specialist moving towards SysAdmin/DevOps. He's comfortable with PowerShell, CI and infra, and has worked with React/Redux before. Svelte is new to him, so point out where it differs from React (runes vs hooks, stores vs Redux).
-- He wants to learn the codebase, so after each change, briefly explain what changed in which file and why, and suggest a commit message.
+- He wants to learn the codebase, so in each PR, briefly explain what changed in which file and why.
 - Prefer clear, readable code to clever code. Add comments where Svelte or ECharts behaviour isn't obvious.
 - Ask before adding a new dependency.
