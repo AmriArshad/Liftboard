@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.3.0](https://github.com/AmriArshad/Liftboard/compare/v0.2.0...v0.3.0) (2027-01-01)
+
+
+### Features
+
+* make records and sessions readable on phones ([#37](https://github.com/AmriArshad/Liftboard/issues/37)) ([95da5c2](https://github.com/AmriArshad/Liftboard/commit/95da5c2b56f99e93b943438d469b3da550cc34c5))
+* **upload:** show how to export a CSV from Hevy ([#35](https://github.com/AmriArshad/Liftboard/issues/35)) ([3ae1920](https://github.com/AmriArshad/Liftboard/commit/3ae19204aa8241455e4b918df57153cf312e5827))
+
+
+### Docs
+
+* explain what, why and tests in every PR ([#51](https://github.com/AmriArshad/Liftboard/issues/51)) ([74c32f5](https://github.com/AmriArshad/Liftboard/commit/74c32f5839e3a8d93383ea6609e6a969ba3a8f1a))
+* keep each shared rule once, one PR per feature ([#52](https://github.com/AmriArshad/Liftboard/issues/52)) ([9c36fee](https://github.com/AmriArshad/Liftboard/commit/9c36fee22a4937b512150552255c948599f93935))
+* let agents commit and push without waiting ([#50](https://github.com/AmriArshad/Liftboard/issues/50)) ([39d553d](https://github.com/AmriArshad/Liftboard/commit/39d553d243c3ecc53c5613752963e0375be7fb25))
+
 ## [0.2.0](https://github.com/AmriArshad/Liftboard/compare/v0.1.1...v0.2.0) (2026-11-04)
 
 
