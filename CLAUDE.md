@@ -145,14 +145,17 @@ Later ideas (don't build these unless asked): muscle-group split, comparing two 
 
 ## Git conventions
 
-- Small, focused commits using Conventional Commits (`feat:`, `fix:`, `chore:`, `test:`, `docs:`, `ci:`).
-- Do work on feature branches (`feat/upload`, `feat/exercise-explorer`) and merge through PRs. Tag releases (`v0.1.0`).
-- **Don't add `Co-Authored-By` lines or session-link trailers to commit messages.**
-- Commit and push regularly, and open a PR when you are confident the job is done. Loop through the tasks until all are done. Start subagents or a swarm when needed. Amri merges.
+- Conventional Commits (`feat:`, `fix:`, `chore:`, `test:`, `docs:`, `ci:`).
+- Name branches like `feat/upload`. Tag releases (`v0.1.0`).
+<!-- memory-bank: code rules (its show.sh looks for this line) -->
+- Build on your own until all tasks are done. Start subagents or a swarm when needed. One branch and one pull request (PR) for each feature, one commit for each subtask. Small changes join that PR. Push regularly. Amri merges.
+- Each PR has: What, Why, Tested, Not tested. Add screenshots where they help (link them as `https://github.com/…/blob/<commit>/<file>?raw=true`).
+- No `Co-Authored-By`, session links or other trailers in commits or PRs.
+- Each test must fail when its code is wrong. When the checks miss a bug, find out why and add the smallest check that catches it.
 
 ## Working with Amri
 
 - Amri is an IT Ops specialist moving towards SysAdmin/DevOps. He's comfortable with PowerShell, CI and infra, and has worked with React/Redux before. Svelte is new to him, so point out where it differs from React (runes vs hooks, stores vs Redux).
-- He wants to learn the codebase, so in each PR, briefly explain what changed in which file, why, how it was tested and what was not tested. Add screenshots where they help.
+- He wants to learn the codebase, so name the changed files in each PR.
 - Prefer clear, readable code to clever code. Add comments where Svelte or ECharts behaviour isn't obvious.
 - Ask before adding a new dependency.
